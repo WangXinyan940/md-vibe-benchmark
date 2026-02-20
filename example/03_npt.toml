@@ -1,0 +1,22 @@
+[general]
+type = "npt"
+step = 10000
+timestep = 0.002         # ps
+
+[thermostat]
+temperature = 300.0
+coupling = 1.0
+
+[barostat]
+pressure = 1.0           # atm
+
+[restraint]
+selection = "protein"
+force_constant = 50.0
+
+[output]
+state = "npt-300.xml"
+trajectory = "npt-300.dcd"
+trajectory_interval = 1000
+log = "npt-300.log"
+log_interval = 1000

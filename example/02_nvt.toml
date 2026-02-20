@@ -1,0 +1,19 @@
+[general]
+type = "nvt"
+step = 10000
+timestep = 0.001         # ps
+
+[thermostat]             # 固定使用 Langevin middle thermostat
+temperature = 150.0      # K
+coupling = 1.0           # ps^-1
+
+[restraint]
+selection = "protein"
+force_constant = 100.0
+
+[output]
+state = "nvt-150.xml"
+trajectory = "nvt-150.dcd"
+trajectory_interval = 1000
+log = "nvt-150.log"
+log_interval = 1000

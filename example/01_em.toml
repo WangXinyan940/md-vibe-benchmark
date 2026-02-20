@@ -1,0 +1,15 @@
+[general]
+type = "minimization"
+step = 10000
+
+[minimization]
+energy_tolerance = 1.0   # kJ/mol
+
+[restraint]              # 可选
+selection = "protein"
+force_constant = 100.0   # kcal/mol/Å^2
+
+[output]
+state = "em.xml"
+log = "em.log"
+log_interval = 1000

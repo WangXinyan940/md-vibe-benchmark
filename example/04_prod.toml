@@ -1,0 +1,18 @@
+[general]
+type = "npt"
+step = 100000
+timestep = 0.002
+
+[thermostat]
+temperature = 300.0
+coupling = 1.0
+
+[barostat]
+pressure = 1.0
+
+[output]
+state = "npt-prod.xml"
+trajectory = "npt-prod.dcd"
+trajectory_interval = 1000
+log = "npt-prod.log"
+log_interval = 1000

@@ -1,0 +1,17 @@
+[workspace]
+authors = ["WangXinyan940 <wangxy940930@gmail.com>"]
+channels = ["conda-forge"]
+name = "basic"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+openmm = ">=8.4.0,<9"
+pytest = ">=9.0.2,<10"
+uv = ">=0.10.4,<0.11"
+ruff = ">=0.15.1,<0.16"
+mypy = ">=1.19.1,<2"
+mdanalysis = ">=2.10.0,<3"
+parmed = ">=4.3.1,<5"
